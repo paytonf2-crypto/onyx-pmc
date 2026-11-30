@@ -1,0 +1,1 @@
+window.ONYX_AUTH = { url: '', key: '' };
