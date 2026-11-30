@@ -1,1 +1,1 @@
-window.ONYX_AUTH = { url: '', key: '' };
+window.ONYX_AUTH = { url: 'https://ptzmkfypfjvuomukmxku.supabase.co', key: 'sb_publishable_BTUU3fyPAkk8Rvis41CEZQ_1fRkMSr8' };
